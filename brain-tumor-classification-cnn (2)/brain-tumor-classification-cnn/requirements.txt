@@ -1,0 +1,13 @@
+tensorflow==2.21.0
+keras==3.15.1
+numpy
+h5py
+opencv-python-headless
+scipy
+scikit-learn
+pandas
+matplotlib
+seaborn
+tqdm
+ipython
+notebook
